@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="glaciar" data-acento="cielo" data-vidrio="escarchado" data-bordes="suave" data-escala="comodo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dff3ff">
+  <title>FríoSeguro · Cuidamos la frescura de tu negocio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <div class="fondoEscarcha" aria-hidden="true">
+    <div class="luzFondo luzUno"></div>
+    <div class="luzFondo luzDos"></div>
+    <div class="luzFondo luzTres"></div>
+    <div class="particulasEscarcha" id="capaEscarcha"></div>
+  </div>
+
+  <div class="contenedorApp">
+    <header class="barraSuperior">
+      <div class="barraInterior">
+        <a href="#/inicio" class="marca">
+          <span class="marcaIcono" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none">
+              <path d="M14 3.5V24.5M5 8.7L23 19.3M23 8.7L5 19.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M11 6.2L14 8.8L17 6.2M11 21.8L14 19.2L17 21.8M6.2 12.6L9.4 11.4L8.2 8.2M21.8 15.4L18.6 16.6L19.8 19.8M21.8 12.6L18.6 11.4L19.8 8.2M6.2 15.4L9.4 16.6L8.2 19.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="14" cy="14" r="2.6" fill="currentColor"/>
+            </svg>
+          </span>
+          <span class="marcaTexto">
+            <strong>FríoSeguro</strong>
+            <small id="subtituloMarca">Frescura bajo cuidado</small>
+          </span>
+        </a>
+
+        <nav class="menuPrincipal" id="navegacion" aria-label="Secciones principales">
+          <a href="#/inicio" class="enlaceMenu activa" data-pagina="inicio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5"/></svg>
+            <span>Inicio</span>
+          </a>
+          <a href="#/historial" class="enlaceMenu" data-pagina="historial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+            <span>Historial</span>
+          </a>
+          <a href="#/avisos" class="enlaceMenu" data-pagina="avisos">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+            <span>Avisos</span>
+            <span class="contadorMenu" id="contadorAvisos" hidden>0</span>
+          </a>
+          <a href="#/ajustes" class="enlaceMenu" data-pagina="ajustes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Ajustes</span>
+          </a>
+        </nav>
+
+        <div class="accionesBarra">
+          <div class="pastillaConexion" id="estadoConexion">
+            <span class="puntoEstado"></span>
+            <span id="textoConexion">Esperando</span>
+          </div>
+
+          <button class="botonPastilla" id="botonPersonalizar" type="button" title="Personalizar apariencia">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".7" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".7" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".7" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".7" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.5-.75 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"/></svg>
+            <span class="ocultarMovil">Personalizar</span>
+          </button>
+
+          <button class="botonIcono" id="botonActualizar" type="button" title="Actualizar ahora" aria-label="Actualizar lecturas">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5M6.5 9a7 7 0 0 1 12.5-2l1 1M4 16l1 1a7 7 0 0 0 12.5-2"/></svg>
+          </button>
+
+          <button class="botonIcono" id="botonSalir" type="button" title="Salir o cambiar clave" aria-label="Salir">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="contenidoPrincipal">
+      <div id="avisoGeneral" class="aviso" role="status" hidden></div>
+
+      <section class="pagina activa" id="paginaInicio" aria-labelledby="textoSaludo">
+        <div class="filaSaludo" id="bloqueSaludo">
+          <div>
+            <p class="fechaSaludo" id="fechaHoy">Hoy</p>
+            <h1 id="textoSaludo">Hola, bienvenido</h1>
+            <p class="subtituloSaludo" id="ultimaLectura">Buscando la última lectura de tu refrigerador...</p>
+          </div>
+          <button class="boton botonSuave" id="actualizarInicio" type="button">Actualizar ahora</button>
+        </div>
+
+        <div class="cuadriculaPrincipal">
+          <article class="tarjetaCristal tarjetaResumen" id="tarjetaPrincipal">
+            <div class="resumenCabecera">
+              <div class="fichaRefri">
+                <span class="iconoRefri" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11"/>
+                    <path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong id="nombreRefri">Refrigerador principal</strong>
+                  <span id="horaLectura">Sin actualización</span>
+                </div>
+              </div>
+              <div class="etiquetaEstado" id="etiquetaEstado">
+                <span class="iconoEstado" id="iconoEstado">●</span>
+                <span id="textoEstado">Esperando señal</span>
+              </div>
+            </div>
+
+            <div class="resumenCuerpo">
+              <div class="bloqueTemperatura">
+                <span class="etiquetaTemp">Temperatura interior</span>
+                <div class="cifraTemperatura">
+                  <strong id="valorTemperatura">—</strong>
+                  <span>°C</span>
+                </div>
+                <p class="mensajeResumen" id="mensajeEstado">En cuanto llegue la primera medición verás aquí el estado de refrigeración.</p>
+              </div>
+
+              <div class="cajaMedidor" aria-hidden="true">
+                <svg class="medidorTemp" viewBox="0 0 160 110">
+                  <path class="pistaMedidor" d="M 20 92 A 60 60 0 1 1 140 92" fill="none" stroke-width="12" stroke-linecap="round"/>
+                  <path class="rellenoMedidor" id="arcoTemperatura" d="M 20 92 A 60 60 0 1 1 140 92" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="235" stroke-dashoffset="235"/>
+                </svg>
+                <div class="pieMedidor">
+                  <span id="textoRango">Rango seguro</span>
+                  <strong id="rangoConfigurado">—</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="tarjetasLado">
+            <article class="tarjetaCristal tarjetaDato" id="tarjetaPuerta">
+              <div class="iconoDato iconoPuerta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M15 12h.01"/></svg>
+              </div>
+              <div class="textoDato">
+                <span>Puerta</span>
+                <strong id="valorPuerta">—</strong>
+                <small id="tiempoPuerta">Revisando cierre</small>
+              </div>
+            </article>
+
+            <article class="tarjetaCristal tarjetaDato" id="tarjetaRango">
+              <div class="iconoDato iconoRango" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2 2 0 0 0-4 0v11.26a4 4 0 1 0 4 0z"/></svg>
+              </div>
+              <div class="textoDato">
+                <span>Rango seguro</span>
+                <strong id="valorRango">—</strong>
+                <small id="detalleRango">Límites configurados</small>
+              </div>
+            </article>
+
+            <article class="tarjetaCristal tarjetaDato">
+              <div class="iconoDato iconoResumen" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+              </div>
+              <div class="textoDato">
+                <span>Mín. y máx. (24 h)</span>
+                <strong id="resumenDia">—</strong>
+                <small id="detalleResumenDia">Sin lecturas recientes</small>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="cuadriculaPaneles">
+          <article class="tarjetaCristal panel">
+            <div class="cabeceraPanel">
+              <div>
+                <h3>Así se ha mantenido hoy</h3>
+                <p>Temperatura dentro de tu refrigerador en las últimas 24 horas</p>
+              </div>
+              <span class="leyenda"><span class="puntoLeyenda"></span> Temperatura</span>
+            </div>
+            <div class="zonaGrafica">
+              <svg class="graficaLinea" id="graficaInicio" viewBox="0 0 900 270" role="img" aria-label="Gráfica de temperatura interior"></svg>
+              <p class="graficaVacia" id="inicioVacio">Todavía no hay suficientes lecturas para dibujar la curva.</p>
+            </div>
+          </article>
+
+          <article class="tarjetaCristal panel">
+            <div class="cabeceraPanel">
+              <div>
+                <h3>Últimos avisos</h3>
+                <p>Lo más reciente que conviene revisar</p>
+              </div>
+              <a class="enlaceTexto" href="#/avisos">Ver todos →</a>
+            </div>
+            <div id="avisosRecientes" class="listaEventos">
+              <p class="estadoVacio">Todo tranquilo, no hay avisos recientes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="pagina" id="paginaHistorial" aria-labelledby="tituloHistorial" hidden>
+        <div class="cabeceraSeccion">
+          <h2 id="tituloHistorial">Recorrido de temperatura</h2>
+          <p>Revisa cómo se ha comportado tu refrigerador a lo largo del día o de la semana.</p>
+        </div>
+
+        <article class="tarjetaCristal panel">
+          <div class="filaFiltros">
+            <div class="grupoFiltro">
+              <span class="etiquetaControl">Ver por</span>
+              <div class="grupoBotones" id="botonesPeriodo">
+                <button class="opcionBoton" type="button" data-periodo="1h">1 hora</button>
+                <button class="opcionBoton activa" type="button" data-periodo="24h">24 horas</button>
+                <button class="opcionBoton" type="button" data-periodo="7d">7 días</button>
+              </div>
+            </div>
+            <div class="pastillaResumen" id="resumenHistorial">Sin datos en el periodo</div>
+          </div>
+
+          <div class="cabeceraPanel">
+            <div>
+              <h3>Temperatura interior</h3>
+              <p id="descripcionHistorial">Resumen de las últimas 24 horas</p>
+            </div>
+            <div class="etiquetaGrafica">°C</div>
+          </div>
+          <div class="zonaGrafica zonaGraficaGrande">
+            <svg class="graficaLinea" id="graficaHistorial" viewBox="0 0 900 300" role="img" aria-label="Gráfica de historial"></svg>
+            <p class="graficaVacia" id="historialVacio">No hay mediciones guardadas en este periodo.</p>
+          </div>
+        </article>
+
+        <article class="tarjetaCristal panel panelTabla">
+          <div class="cabeceraPanel">
+            <div>
+              <h3>Registros guardados</h3>
+              <p id="subtituloTabla">Lecturas recientes del periodo elegido</p>
+            </div>
+          </div>
+          <div class="contenedorTabla">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha y hora</th>
+                  <th>Temperatura</th>
+                  <th>Puerta</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody id="tablaHistorial">
+                <tr><td colspan="4" class="tablaVacia">Sin registros todavía</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="pagina" id="paginaAvisos" aria-labelledby="tituloAvisos" hidden>
+        <div class="cabeceraSeccion">
+          <h2 id="tituloAvisos">Avisos y cuidados</h2>
+          <p>Aquí aparecen los momentos en que la temperatura salió de rango o la puerta se quedó abierta.</p>
+        </div>
+
+        <div class="barraFiltros">
+          <div class="grupoBotones" id="filtrosAvisos">
+            <button class="opcionBoton activa" type="button" data-filtro="todas">Todos</button>
+            <button class="opcionBoton" type="button" data-filtro="temperatura">Temperatura</button>
+            <button class="opcionBoton" type="button" data-filtro="puerta">Puerta abierta</button>
+            <button class="opcionBoton" type="button" data-filtro="sensor">Lectura</button>
+          </div>
+        </div>
+
+        <div class="disposicionAvisos">
+          <div class="tarjetaCristal panel panelListaAvisos">
+            <div class="cabeceraPanel">
+              <h3>Lista de avisos</h3>
+              <span id="totalAvisos" class="conteoDiscreto">0 avisos</span>
+            </div>
+            <div id="listaAvisos" class="listaAvisos">
+              <p class="estadoVacio">Todo tranquilo, no hay avisos registrados.</p>
+            </div>
+          </div>
+
+          <aside class="tarjetaCristal panel panelDetalleAviso">
+            <div class="cabeceraPanel">
+              <h3>Detalles</h3>
+            </div>
+            <div id="detalleAviso" class="detalleVacio">
+              <div class="simboloDetalle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11"/>
+                  <path d="M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/>
+                </svg>
+              </div>
+              <p>Toca cualquier aviso de la lista para ver qué pasó en ese momento.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="pagina" id="paginaAjustes" aria-labelledby="tituloAjustes" hidden>
+        <div class="cabeceraSeccion">
+          <h2 id="tituloAjustes">Ajustes de tu refrigerador</h2>
+          <p>Elige el rango ideal para tus productos y haz que FríoSeguro se vea a tu gusto.</p>
+        </div>
+
+        <form id="formularioAjustes" class="cuadriculaAjustes">
+          <article class="tarjetaCristal panel">
+            <div class="cabeceraPanel">
+              <div>
+                <h3>Límites de cuidado</h3>
+                <p>Define tanto la temperatura mínima como la máxima para evitar que se calienten o se congelen tus alimentos.</p>
+              </div>
+            </div>
+
+            <div class="filaSugerencias">
+              <span class="etiquetaSugerencias">Sugerencias rápidas:</span>
+              <button type="button" class="chipSugerencia" data-min="1" data-max="4" data-puerta="45">Lácteos y frescos (1 a 4 °C)</button>
+              <button type="button" class="chipSugerencia" data-min="-1" data-max="2" data-puerta="30">Carnes y pescados (-1 a 2 °C)</button>
+              <button type="button" class="chipSugerencia" data-min="2" data-max="7" data-puerta="60">Bebidas y postres (2 a 7 °C)</button>
+              <button type="button" class="chipSugerencia" data-min="-22" data-max="-15" data-puerta="30">Congelador (-22 a -15 °C)</button>
+            </div>
+
+            <div class="campoAjuste">
+              <div>
+                <label for="limiteTempMin">Avisar si baja de esta temperatura</label>
+                <p>Te protege contra congelamiento indeseado en verduras, lácteos, salsas o bebidas.</p>
+              </div>
+              <div class="campoConUnidad">
+                <input type="number" id="limiteTempMin" name="limiteTempMin" min="-30" max="25" step="0.1" required>
+                <span>°C</span>
+              </div>
+            </div>
+
+            <div class="campoAjuste">
+              <div>
+                <label for="limiteTempMax">Avisar si sube de esta temperatura</label>
+                <p>Cuando el interior pase este punto se activará la alerta para proteger tus productos.</p>
+              </div>
+              <div class="campoConUnidad">
+                <input type="number" id="limiteTempMax" name="limiteTempMax" min="-30" max="25" step="0.1" required>
+                <span>°C</span>
+              </div>
+            </div>
+
+            <div class="campoAjuste">
+              <div>
+                <label for="limitePuerta">Tiempo máximo con la puerta abierta</label>
+                <p>Ideal para evitar que se escape el frío durante el servicio o al acomodar mercancía.</p>
+              </div>
+              <div class="campoConUnidad">
+                <input type="number" id="limitePuerta" name="limitePuerta" min="5" max="3600" step="1" required>
+                <span>seg</span>
+              </div>
+            </div>
+
+            <div class="accionesAjuste">
+              <span id="mensajeAjustes" role="status">Los cambios se aplican solos en unos segundos.</span>
+              <button class="boton botonPrincipal" type="submit" id="guardarAjustes">Guardar ajustes</button>
+            </div>
+          </article>
+
+          <div class="ladoAjustes">
+            <article class="tarjetaCristal panel">
+              <div class="cabeceraPanel">
+                <div>
+                  <h3>Hazlo a tu estilo</h3>
+                  <p>Cambia colores, ambiente de frío, nombre de tu negocio y tamaño de texto.</p>
+                </div>
+              </div>
+              <div class="cajaPromo">
+                <button type="button" class="boton botonSuave botonAncho" id="abrirPersonalizadorAjustes">Abrir personalización</button>
+              </div>
+            </article>
+
+            <article class="tarjetaCristal panel">
+              <div class="cabeceraPanel">
+                <div>
+                  <h3>Tu equipo</h3>
+                  <p>Estado actual de la conexión</p>
+                </div>
+              </div>
+              <dl class="datosEquipo">
+                <div><dt>Nombre del equipo</dt><dd id="equipoNombre">—</dd></div>
+                <div><dt>Estado</dt><dd id="equipoConexion">Sin señal</dd></div>
+                <div><dt>Calidad de señal</dt><dd id="equipoWifi">—</dd></div>
+                <div><dt>Última actualización</dt><dd id="equipoActualizado">—</dd></div>
+              </dl>
+            </article>
+          </div>
+        </form>
+      </section>
+
+      <footer class="piePagina">
+        <span id="pieNegocio">FríoSeguro</span>
+        <span>·</span>
+        <span>Cuidando la frescura todos los días</span>
+      </footer>
+    </main>
+
+    <nav class="barraMovil" aria-label="Navegación móvil">
+      <a href="#/inicio" class="enlaceMovil activa" data-pagina="inicio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5.5 9.5V20a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1V9.5"/></svg>
+        <span>Inicio</span>
+      </a>
+      <a href="#/historial" class="enlaceMovil" data-pagina="historial">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></svg>
+        <span>Historial</span>
+      </a>
+      <a href="#/avisos" class="enlaceMovil" data-pagina="avisos">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+        <span>Avisos</span>
+        <span class="puntoMovil" id="puntoAvisoMovil" hidden></span>
+      </a>
+      <a href="#/ajustes" class="enlaceMovil" data-pagina="ajustes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        <span>Ajustes</span>
+      </a>
+    </nav>
+  </div>
+
+  <div class="fondoCajon" id="fondoPersonalizar" hidden>
+    <aside class="cajonPersonalizar" id="cajonPersonalizar" role="dialog" aria-modal="true" aria-labelledby="tituloPersonalizar">
+      <div class="cabeceraCajon">
+        <div>
+          <h2 id="tituloPersonalizar">Personaliza tu espacio</h2>
+          <p>Cada persona puede ajustar colores, estilo y nombres a su gusto.</p>
+        </div>
+        <button type="button" class="botonIcono" id="cerrarPersonalizar" aria-label="Cerrar personalización">✕</button>
+      </div>
+
+      <div class="cuerpoCajon">
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Tu negocio</span>
+          <div class="entradasPersonalizar">
+            <label>
+              <span>Nombre del negocio o tu nombre</span>
+              <input type="text" id="entradaNegocio" maxlength="36" placeholder="Ej. Café Aurora, Mi cocina...">
+            </label>
+            <label>
+              <span>Nombre de este refrigerador</span>
+              <input type="text" id="entradaRefri" maxlength="36" placeholder="Ej. Vitrina de postres, Cámara 1">
+            </label>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Atmósfera de frío</span>
+          <div class="cuadriculaTemas">
+            <button type="button" class="opcionTema activa" data-tema="glaciar">
+              <span class="vistaTema temaGlaciar"></span>
+              <strong>Brisa Glaciar</strong>
+              <small>Luz clara y cristalina</small>
+            </button>
+            <button type="button" class="opcionTema" data-tema="noche">
+              <span class="vistaTema temaNoche"></span>
+              <strong>Noche Polar</strong>
+              <small>Oscuro y relajado</small>
+            </button>
+            <button type="button" class="opcionTema" data-tema="menta">
+              <span class="vistaTema temaMenta"></span>
+              <strong>Menta Fresca</strong>
+              <small>Toque limpio y natural</small>
+            </button>
+            <button type="button" class="opcionTema" data-tema="bruma">
+              <span class="vistaTema temaBruma"></span>
+              <strong>Bruma Invernal</strong>
+              <small>Suave y elegante</small>
+            </button>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Color principal</span>
+          <div class="filaColores">
+            <button type="button" class="muestraColor activa" data-acento="cielo" style="--muestra:#0ea5e9" aria-label="Cielo helado" title="Cielo helado"></button>
+            <button type="button" class="muestraColor" data-acento="turquesa" style="--muestra:#06b6d4" aria-label="Turquesa ártico" title="Turquesa ártico"></button>
+            <button type="button" class="muestraColor" data-acento="menta" style="--muestra:#10b981" aria-label="Menta fresca" title="Menta fresca"></button>
+            <button type="button" class="muestraColor" data-acento="zafiro" style="--muestra:#3b82f6" aria-label="Zafiro frío" title="Zafiro frío"></button>
+            <button type="button" class="muestraColor" data-acento="lavanda" style="--muestra:#6366f1" aria-label="Lavanda" title="Lavanda"></button>
+            <button type="button" class="muestraColor" data-acento="baya" style="--muestra:#f43f5e" aria-label="Fruto rojo" title="Fruto rojo"></button>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Efecto de escarcha en tarjetas</span>
+          <div class="filaOpciones">
+            <button type="button" class="pildoraOpcion activa" data-vidrio="escarchado">Escarchado</button>
+            <button type="button" class="pildoraOpcion" data-vidrio="suave">Suave</button>
+            <button type="button" class="pildoraOpcion" data-vidrio="solido">Sólido limpio</button>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Forma de las tarjetas</span>
+          <div class="filaOpciones">
+            <button type="button" class="pildoraOpcion activa" data-bordes="suave">Muy suave</button>
+            <button type="button" class="pildoraOpcion" data-bordes="equilibrado">Equilibrada</button>
+            <button type="button" class="pildoraOpcion" data-bordes="recto">Definida</button>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Tamaño de lectura</span>
+          <div class="filaOpciones">
+            <button type="button" class="pildoraOpcion activa" data-escala="comodo">Normal</button>
+            <button type="button" class="pildoraOpcion" data-escala="grande">Grande (ideal en cocina)</button>
+          </div>
+        </div>
+
+        <div class="grupoPersonalizar">
+          <span class="tituloPersonalizar">Detalles de ambiente</span>
+          <label class="filaInterruptor">
+            <span>
+              <strong>Brisa helada en el fondo</strong>
+              <small>Cristales suaves en movimiento</small>
+            </span>
+            <input type="checkbox" id="opcionNieve" checked>
+            <span class="interruptor"></span>
+          </label>
+          <label class="filaInterruptor">
+            <span>
+              <strong>Mostrar saludo del día</strong>
+              <small>Mensaje de bienvenida arriba del inicio</small>
+            </span>
+            <input type="checkbox" id="opcionSaludo" checked>
+            <span class="interruptor"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="pieCajon">
+        <button type="button" class="boton botonFantasma" id="restablecerEstilo">Volver al estilo original</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="fondoAcceso" id="fondoAcceso" role="dialog" aria-modal="true" aria-labelledby="tituloAcceso">
+    <form class="tarjetaAcceso" id="formularioAcceso">
+      <div class="iconoAcceso" aria-hidden="true">
+        <svg viewBox="0 0 28 28" fill="none">
+          <path d="M14 3.5V24.5M5 8.7L23 19.3M23 8.7L5 19.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="14" cy="14" r="2.8" fill="currentColor"/>
+        </svg>
+      </div>
+      <h2 id="tituloAcceso">Bienvenido a FríoSeguro</h2>
+      <p>Escribe tu clave para ver cómo están tus refrigeradores y cuidar la frescura de tus alimentos.</p>
+      <label for="entradaClave">Clave de acceso</label>
+      <input id="entradaClave" type="password" autocomplete="off" spellcheck="false" placeholder="Escribe tu clave" required>
+      <p class="errorAcceso" id="errorAcceso" role="alert" hidden></p>
+      <button class="boton botonPrincipal botonAncho" type="submit" id="botonEntrar">Entrar</button>
+      <small>Tu acceso se guarda solo mientras mantengas esta ventana abierta.</small>
+    </form>
+  </div>
+</body>
+</html>
